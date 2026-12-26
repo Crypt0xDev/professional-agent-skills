@@ -1,0 +1,192 @@
+{
+  "name": "professional-agent-skills",
+  "description": "129 skills in 13 packages for software, security, design, engineering, education and AI agents.",
+  "owner": {
+    "name": "Crypt0xDev",
+    "url": "https://github.com/Crypt0xDev"
+  },
+  "plugins": [
+    {
+      "name": "software-engineering",
+      "source": "./",
+      "strict": false,
+      "description": "API and interface design, GraphQL evaluation and idea refinement.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Crypt0xDev",
+        "url": "https://github.com/Crypt0xDev"
+      },
+      "license": "MIT",
+      "category": "development",
+      "skills": ["./skills/software-engineering/"]
+    },
+    {
+      "name": "frontend-design",
+      "source": "./",
+      "strict": false,
+      "description": "Distinctive frontend design and WCAG accessibility audits.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Crypt0xDev",
+        "url": "https://github.com/Crypt0xDev"
+      },
+      "license": "MIT",
+      "category": "development",
+      "skills": ["./skills/frontend-design/"]
+    },
+    {
+      "name": "software-quality",
+      "source": "./",
+      "strict": false,
+      "description": "Code review, test-driven development, end-to-end and browser testing, and lean-code audits.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Crypt0xDev",
+        "url": "https://github.com/Crypt0xDev"
+      },
+      "license": "MIT",
+      "category": "development",
+      "skills": ["./skills/software-quality/"]
+    },
+    {
+      "name": "devops-engineering",
+      "source": "./",
+      "strict": false,
+      "description": "Deployment by project stage, containers, infrastructure as code, git workflow and launch practices.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Crypt0xDev",
+        "url": "https://github.com/Crypt0xDev"
+      },
+      "license": "MIT",
+      "category": "development",
+      "skills": ["./skills/devops-engineering/"]
+    },
+    {
+      "name": "performance-optimization",
+      "source": "./",
+      "strict": false,
+      "description": "Application performance and SQL query optimization, always from measurements.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Crypt0xDev",
+        "url": "https://github.com/Crypt0xDev"
+      },
+      "license": "MIT",
+      "category": "development",
+      "skills": ["./skills/performance-optimization/"]
+    },
+    {
+      "name": "engineering-workflow",
+      "source": "./",
+      "strict": false,
+      "description": "Planning, spec-driven and source-driven development, documentation and observability workflows.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Crypt0xDev",
+        "url": "https://github.com/Crypt0xDev"
+      },
+      "license": "MIT",
+      "category": "development",
+      "skills": ["./skills/engineering-workflow/"]
+    },
+    {
+      "name": "defensive-security",
+      "source": "./",
+      "strict": false,
+      "description": "Security Studio: defensive cybersecurity framework for secure software development, threat modeling, supply chain, testing, incident response, vulnerability management, compliance and privacy (including Peru's Ley 29733). Authorized testing only: every engagement is scoped and authorized before any active step.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Crypt0xDev",
+        "url": "https://github.com/Crypt0xDev"
+      },
+      "license": "MIT",
+      "category": "security",
+      "skills": ["./skills/defensive-security/"]
+    },
+    {
+      "name": "adobe-creative",
+      "source": "./",
+      "strict": false,
+      "description": "Creative production with the Adobe Creative Cloud apps: project routing, typography, motion graphics, generative AI, color management and delivery, quality gates and safe automation.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Crypt0xDev",
+        "url": "https://github.com/Crypt0xDev"
+      },
+      "license": "MIT",
+      "category": "design",
+      "skills": ["./skills/adobe-creative/"]
+    },
+    {
+      "name": "autodesk-engineering",
+      "source": "./",
+      "strict": false,
+      "description": "Engineering Studio: engineering work with AutoCAD, Revit, Civil 3D, Inventor, Fusion and 3ds Max. It covers project direction, traceable calculations, jurisdiction-aware standards (including Peru), risk assessment, technical drawing, safe automation and quality gates.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Crypt0xDev",
+        "url": "https://github.com/Crypt0xDev"
+      },
+      "license": "MIT",
+      "category": "design",
+      "skills": ["./skills/autodesk-engineering/"]
+    },
+    {
+      "name": "academic-education",
+      "source": "./",
+      "strict": false,
+      "description": "Academic support for teachers and students: lesson planning and assessment aligned to Peru's CNEB, rubrics, exams, UDL materials, teaching slides, progress reports, academic writing and a mathematics tutor.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Crypt0xDev",
+        "url": "https://github.com/Crypt0xDev"
+      },
+      "license": "MIT",
+      "category": "learning",
+      "skills": ["./skills/academic-education/"]
+    },
+    {
+      "name": "shared-core",
+      "source": "./",
+      "strict": false,
+      "description": "Base skills for working with agents: using and creating skills, token savings, interviews, constraints and adversarial review.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Crypt0xDev",
+        "url": "https://github.com/Crypt0xDev"
+      },
+      "license": "MIT",
+      "category": "productivity",
+      "skills": ["./skills/shared-core/"]
+    },
+    {
+      "name": "memory-palace",
+      "source": "./",
+      "strict": false,
+      "description": "Memory palace skills for recalling and organizing context across tasks.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Crypt0xDev",
+        "url": "https://github.com/Crypt0xDev"
+      },
+      "license": "MIT",
+      "category": "productivity",
+      "skills": ["./skills/memory-palace/"]
+    },
+    {
+      "name": "omniroute",
+      "source": "./",
+      "strict": false,
+      "description": "Skills for operating OmniRoute: CLI commands, providers, routing, API keys, budgets and webhooks.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Crypt0xDev",
+        "url": "https://github.com/Crypt0xDev"
+      },
+      "license": "MIT",
+      "category": "productivity",
+      "skills": ["./skills/omniroute/"]
+    }
+  ]
+}
